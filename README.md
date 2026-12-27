@@ -6,7 +6,7 @@ Replay a Zenbot 4 session against the market close, one period at a time.
 
 [![A replay reveals buy and sell markers as the session progresses.](preview.gif)](https://iskornienko.github.io/zb-status/)
 
-**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+> **Just for fun** · I created this repo on May 22, 2017, before I used generative AI. I gave it a quick AI-assisted cleanup for fun, without checking whether the idea is still relevant or useful. Treat it as a playground.
 
 Scrub back from the last close to reveal each buy and sell. The synthetic session runs for 100 one-minute periods and contains four fills.
 

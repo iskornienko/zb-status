@@ -151,3 +151,16 @@ output {
 canvas {
   background: #071713;
 }
+
+#origin-note {
+  display: block;
+  margin: 2rem 0 1.5rem;
+  border-top: 1px solid currentColor;
+  padding: 0.9rem 0;
+  font: inherit;
+  font-size: 0.85rem;
+  letter-spacing: normal;
+  line-height: 1.55;
+  text-transform: none;
+  color: inherit;
+}
