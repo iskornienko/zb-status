@@ -2,6 +2,8 @@
 
 Replay a Zenbot 4 session against the market close, one period at a time.
 
+**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+
 ![Session tape running in Chromium](preview.png)
 
 Scrub back from the last close to reveal each buy and sell. The synthetic session runs for 100 one-minute periods and contains four fills.

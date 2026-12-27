@@ -17,7 +17,7 @@ export function display(main, tools, { rows, trades }) {
     " fills so far";
   const c = document.createElement("canvas");
   c.width = 1500;
-  c.height = 430;
+  c.height = 475;
   main.replaceChildren(c);
   const ctx = c.getContext("2d");
   const max = rows.reduce((m, r) => Math.max(r.close, m), -Infinity),
@@ -25,6 +25,18 @@ export function display(main, tools, { rows, trades }) {
   const x = (t) =>
     10 + (1480 * (t - rows[0].time)) / (rows.at(-1).time - rows[0].time);
   ctx.strokeStyle = getComputedStyle(main).color;
+  ctx.save();
+  ctx.globalAlpha = 0.18;
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  for (let n = 0; n <= 4; n++) {
+    const y = 25 + (235 * n) / 4;
+    ctx.moveTo(10, y);
+    ctx.lineTo(1490, y);
+  }
+  ctx.stroke();
+  ctx.restore();
+  ctx.beginPath();
   ctx.lineWidth = 4;
   rows
     .slice(0, index + 1)
@@ -40,6 +52,19 @@ export function display(main, tools, { rows, trades }) {
     ctx.fillText(t.type.toUpperCase(), Math.min(x(t.time), 1420), 350);
   }
   ctx.fillRect(x(row.time), 0, 2, 430);
+  ctx.save();
+  ctx.fillStyle = getComputedStyle(main).color;
+  ctx.font = "22px monospace";
+  for (let n = 0; n <= 4; n++) {
+    const row = rows[Math.round((n * (rows.length - 1)) / 4)];
+    ctx.textAlign = n === 0 ? "left" : n === 4 ? "right" : "center";
+    ctx.fillText(
+      new Date(row.time).toISOString().slice(11, 16),
+      x(row.time),
+      460,
+    );
+  }
+  ctx.restore();
   c.onpointerdown = (e) => {
     slider.value = Math.round((e.offsetX / c.clientWidth) * (rows.length - 1));
     slider.dispatchEvent(new Event("input", { bubbles: true }));

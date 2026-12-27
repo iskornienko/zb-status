@@ -129,3 +129,25 @@ article:first-child {
     min-height: 190px;
   }
 }
+body,
+h1,
+p {
+  font-family: monospace;
+}
+h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  letter-spacing: -0.045em;
+}
+header {
+  color: var(--accent);
+}
+main {
+  border-block: 1px solid #476758;
+  padding: 8px 0;
+}
+output {
+  margin-top: 15px;
+}
+canvas {
+  background: #071713;
+}
