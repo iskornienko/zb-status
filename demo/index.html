@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Session tape</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>ZENBOT 4 <span> / </span> SESSION REPLAY</header>
+  <h1>Session tape</h1>
+  <p>Zenbot 4 · Replay a session and inspect trades against market closes.</p>
+  <section id="tools"></section>
+  <main></main>
+  <output role="status"></output>
+  <details>
+    <summary>Use your own JSON</summary>
+    <textarea aria-label="JSON input" spellcheck="false"></textarea>
+    <div>
+      <button id="apply">Load session</button>
+      <button id="reset">Reset example</button>
+      <button id="download">↓ Result JSON</button>
+    </div>
+  </details>
+  <footer id="origin-note">I created this repo on May 22, 2017, before I used generative AI. I gave it a quick AI-assisted cleanup for fun, without checking whether the idea is still relevant or useful. Treat it as a playground.</footer>
+  <script type="module" src="app.js"></script>
+</html>
