@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Session tape</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>IVAN KORNIENKO <span> / </span> ZB-STATUS</header>
+  <h1>Session tape</h1>
+  <p>Zenbot 4 · Replay a session and inspect trades against market closes.</p>
+  <section id="tools"></section>
+  <main></main>
+  <output role="status"></output>
+  <details>
+    <summary>Use your own JSON</summary>
+    <textarea aria-label="JSON input" spellcheck="false"></textarea>
+    <div>
+      <button id="apply">Load session</button>
+      <button id="reset">Reset example</button>
+      <button id="download">↓ Result JSON</button>
+    </div>
+  </details>
+  <script type="module" src="app.js"></script>
+</html>
